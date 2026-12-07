@@ -335,7 +335,7 @@ Department of Artificial Intelligence and Data Science.
 
 ## Conclusion
 
-Market Mind proposes a human-centric approach to AI-assisted business decision-making by integrating Fast, Slow and Control Reasoning. The framework aims to provide transparent, evidence-based and validated strategic recommendations while ensuring that final business decisions remain under human control.
+Market Mind proposes a human-centric approach to AI-assisted business decision-making by integrating Fast, Slow and Control Reasoning. The framework aims to provide transparent, evidence-based and validated strategic recommendations while ensuring that final business decisions remain under human controls.
 
 ---
 
